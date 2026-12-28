@@ -16,4 +16,4 @@ I am 21, graduated college, work a full time job and like building & researching
 
 ## Activity
 
-<a href="https://zekevoigt.github.io/ZekeVoigt/"><img src="assets/activity.svg?v=4305f97f" alt="Activity: one square per day"></a>
+<a href="https://zekevoigt.github.io/ZekeVoigt/"><img src="assets/activity.svg?v=54748f4c" alt="Activity: one square per day"></a>
