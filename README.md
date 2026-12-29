@@ -1,6 +1,6 @@
 # i'm Zeke 
 
-I am 21, graduated college, work a full time job and like building & researching cool things. I research AI/NN's for a lab I call Andromeda, focusing on two things, how can we make AI safe & how can we build amazing things with a good impact.
+I am 21, graduated college, work a full time job and like building & researching cool things. I research AI/NN's on my own for a lab I call Andromeda, focusing on two things, how can we make AI safe & how can we build amazing things with a good impact.
 
 ## Reports
 
